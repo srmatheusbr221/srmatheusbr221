@@ -1,6 +1,6 @@
 ## Hi, I'm Matheus
 
-I build small open source tools for the boring parts of a repo, and I write down how I work with AI coding assistants.
+I build small open source tools for the boring parts of a repo.
 
 ### What I maintain
 
@@ -9,7 +9,6 @@ I build small open source tools for the boring parts of a repo, and I write down
 | [brdocs](https://github.com/srmatheusbr221/brdocs) | CPF, CNPJ (including the new alphanumeric CNPJ) and CEP helpers. Zero dependencies. |
 | [envguard](https://github.com/srmatheusbr221/envguard) | Checks that `.env.example` still matches your `.env` and the variables your code reads. |
 | [mdlinks](https://github.com/srmatheusbr221/mdlinks) | Finds broken file links and `#anchors` in Markdown. |
-| [ai-pair-playbook](https://github.com/srmatheusbr221/ai-pair-playbook) | Checklists, templates and a failure log for coding with AI assistants. |
 | [srmatheusbr221.github.io](https://srmatheusbr221.github.io) | My site, with a live CPF/CNPJ validator that runs the brdocs code in the browser. |
 
 ### How I work
