@@ -15,7 +15,6 @@ I build small open source tools for the boring parts of a repo, and I write down
 ### How I work
 
 - Small, dependency-free tools with tests and a contributing guide.
-- I use AI assistants (mostly Claude Code) to draft code and docs, and every README says so. I review and test what they produce, and I own the result.
 - Issues labelled `good first issue` in each repo are meant for people starting out. Come say hi.
 
 ### Contact
